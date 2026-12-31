@@ -38,7 +38,7 @@ const controlSearchResult = async function () {
   const query = searchView.getSearchQuery();
   if (!query) return;
   resultView.renderSpinner();
-  console.log(query);
+  // console.log(query);
   await model.loadSearchResult(query);
   // console.log(model.state.search.result);
   resultView.render(model.renderSearchResultPerPage());

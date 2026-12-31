@@ -30,7 +30,7 @@ export const loadRecipe = async function (id) {
     const data = await AJAX(`${API_URL}${id}?key=${KEY}`);
     // console.log(recipe);
     state.recipe = createRecipeobject(data);
-    console.log(id);
+    // console.log(id);
     if (
       state.bookmarks.some(bookmark => {
         return bookmark.id === id;
@@ -49,7 +49,7 @@ export const loadSearchResult = async function (query) {
   try {
     state.search.query = query;
     const data = await AJAX(`${API_URL}?search=${query}&key=${KEY}`);
-    console.log(data);
+    // console.log(data);
     state.search.result = data.data.recipes.map(rec => {
       return {
         id: rec.id,

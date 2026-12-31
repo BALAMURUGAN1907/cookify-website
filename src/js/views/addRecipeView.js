@@ -12,7 +12,7 @@ class addRecipeView extends parentView {
 
   constructor() {
     super();
-    console.log(this._openBtn, this._closeBtn);
+    // console.log(this._openBtn, this._closeBtn);
     this._addHandlerOpenAddRecipe();
     this._closeHandlerOpenAddRecipe();
   }

@@ -39,7 +39,7 @@ export default class parentView {
     this._parentEl.insertAdjacentHTML('afterbegin', markup);
   }
   renderSuccessMessage(message = this._successMsg) {
-    console.log('tsdtu');
+    // console.log('tsdtu');
     const markup = `<div class="message">
               <div>
                 <svg>

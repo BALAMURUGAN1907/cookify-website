@@ -7,7 +7,7 @@ class paginationView extends parentView {
     this._parentEl.addEventListener('click', function (e) {
       const btn = e.target.closest('.btn--inline');
       if (!btn) return;
-      console.log(btn);
+      // console.log(btn);
       const gotoPage = +btn.dataset.goto;
 
       handler(gotoPage);

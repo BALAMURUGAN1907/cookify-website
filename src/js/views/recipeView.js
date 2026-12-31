@@ -30,7 +30,7 @@ class recipeView extends parentView {
       const bookmarkBtn = e.target.closest('.bookmark');
       if (!bookmarkBtn) return;
       handler();
-      console.log(bookmarkBtn);
+      // console.log(bookmarkBtn);
     });
   }
   //   checkUserGenerated() {
